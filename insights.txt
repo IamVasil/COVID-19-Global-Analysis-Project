@@ -1,0 +1,11 @@
+
+Key Insights:
+1. Higher median age strongly correlates with deaths (r=0.6)
+2. Wealthy nations: more cases (testing), lower CFR
+3. Vaccines reduce deaths/case ratio
+4. Model: GDP/vaccines/age predict 70% case variance
+
+Actions:
+1. Prioritize vaccines for elderly/diabetes regions
+2. Build hospital capacity in low-bed countries
+3. Monitor R>1 areas (reproduction_rate column)
